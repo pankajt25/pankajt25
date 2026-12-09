@@ -38,7 +38,7 @@ Ask me about React, Node.js, MongoDB and web dev
 
 # GitHub Stats
 
-<img src="https://github.com/pankajt25/pankajt25/raw/main/assets/stats.svg?v=1796759006" width="100%" alt="GitHub stats">
+<img src="https://github.com/pankajt25/pankajt25/raw/main/assets/stats.svg?v=1796791277" width="100%" alt="GitHub stats">
 
 <table>
 <tr>
